@@ -4,259 +4,255 @@
     "instagram": "___pensieve_",
     "tiktok": "pensieve9"
   },
+  "hero": {
+    "photo1": "photos/hero-1.jpg",
+    "photo2": "photos/hero-2.jpg"
+  },
   "products": [
     {
-      "type": "item",
-      "sku": "K-05",
-      "title": "Серце зі смугами",
-      "price": "від 600 грн",
-      "text": "Гладеньке серце з хвилястими смугами.",
-      "tags": [
-        "1 фото — 600 грн",
-        "2 фото — 650 грн",
-        "срібне покриття"
-      ],
+      "size": "2,6×2,8 см",
       "photos": [
         "photos/ai/k-stripe-1.jpg",
         "photos/ai/k-stripe-2.jpg",
         "photos/ai/k-stripe-3.jpg"
       ],
-      "tone": "",
-      "size": "2,6×2,8 см",
-      "cat": "heart",
       "shape": "heart",
-      "badge": "хіт"
-    },
-    {
-      "type": "item",
-      "sku": "K-10",
-      "title": "Кулон-книжка",
+      "badge": "хіт",
       "price": "від 600 грн",
-      "text": "Кулон-книжечка — розгортається, як справжня книжка, а всередині ваші фото.",
+      "text": "Кулон-серце з вашим фото — персоналізована прикраса з фотографією близької людини всередині. Оригінальний кулон з фотографією стане особливим подарунком для близьких.",
+      "tone": "",
+      "cat": "heart",
+      "title": "Кулон-серце зі смугами з вашим фото",
       "tags": [
         "1 фото — 600 грн",
         "2 фото — 650 грн",
         "срібне покриття"
       ],
+      "type": "item",
+      "sku": "K-05"
+    },
+    {
+      "size": "2,3×1,9 см",
       "photos": [
         "photos/ai/k-book-1.jpg",
         "photos/ai/k-book-w2.jpg",
         "photos/ai/k-book-2.jpg",
         "photos/ai/k-book-w3.jpg"
       ],
-      "tone": "silver",
-      "size": "2,3×1,9 см",
-      "cat": "book",
-      "shape": "book"
-    },
-    {
-      "type": "item",
-      "sku": "K-08",
-      "title": "Круг з орнаментом",
+      "shape": "book",
       "price": "від 600 грн",
-      "text": "Круглий медальйон з геометричним орнаментом.",
+      "text": "Кулон-книжечка — розгортається, як справжня книжка, а всередині ваші фото.",
+      "tone": "silver",
+      "cat": "book",
+      "title": "Кулон-книжка",
       "tags": [
         "1 фото — 600 грн",
         "2 фото — 650 грн",
         "срібне покриття"
       ],
+      "type": "item",
+      "sku": "K-10"
+    },
+    {
+      "size": "3,2×3,2 см",
       "photos": [
         "photos/tile/k-round-real-1.jpg",
         "photos/tile/k-round-real-2.jpg"
       ],
-      "tone": "silver-lift",
-      "size": "3,2×3,2 см",
-      "cat": "round",
-      "shape": "circle"
-    },
-    {
-      "type": "item",
-      "sku": "K-04",
-      "title": "Серце з візерунком",
+      "shape": "circle",
       "price": "від 600 грн",
-      "text": "Серце з ніжним візерунком зовні та всередині.",
+      "text": "Круглий медальйон з геометричним орнаментом.",
+      "tone": "silver-lift",
+      "cat": "round",
+      "title": "Круг з орнаментом",
       "tags": [
         "1 фото — 600 грн",
         "2 фото — 650 грн",
         "срібне покриття"
       ],
+      "type": "item",
+      "sku": "K-08"
+    },
+    {
+      "size": "2,6×2,8 см",
       "photos": [
         "photos/tile/k-heartengr-1.jpg",
         "photos/ai/k-heart-open.jpg",
         "photos/ai/k-heart-satin.jpg"
       ],
-      "tone": "silver-lift",
-      "size": "2,6×2,8 см",
-      "cat": "heart",
-      "shape": "heart"
-    },
-    {
-      "type": "item",
-      "sku": "K-07",
-      "title": "Овал ажурний",
+      "shape": "heart",
       "price": "від 600 грн",
-      "text": "Овальний медальйон з ажурною рамкою.",
+      "text": "Серце з ніжним візерунком зовні та всередині.",
+      "tone": "silver-lift",
+      "cat": "heart",
+      "title": "Серце з візерунком",
       "tags": [
         "1 фото — 600 грн",
         "2 фото — 650 грн",
         "срібне покриття"
       ],
+      "type": "item",
+      "sku": "K-04"
+    },
+    {
+      "size": "3×2,4 см",
       "photos": [
         "photos/tile/k-oval-1.jpg",
         "photos/tile/k-oval-real-open.jpg",
         "photos/tile/k-oval-2.jpg",
         "photos/ai/k-oval-satin.jpg"
       ],
-      "tone": "silver-lift",
-      "size": "3×2,4 см",
-      "cat": "round",
-      "shape": "oval"
-    },
-    {
-      "type": "item",
-      "sku": "K-01",
-      "title": "Серце велике ажурне",
+      "shape": "oval",
       "price": "від 600 грн",
-      "text": "Найбільше серце в колекції — з ажурним візерунком і сердечком посередині.",
+      "text": "Овальний медальйон з ажурною рамкою.",
+      "tone": "silver-lift",
+      "cat": "round",
+      "title": "Овал ажурний",
       "tags": [
         "1 фото — 600 грн",
         "2 фото — 650 грн",
         "срібне покриття"
       ],
+      "type": "item",
+      "sku": "K-07"
+    },
+    {
+      "size": "4×4 см",
       "photos": [
         "photos/tile/k-heart44-1.jpg",
         "photos/tile/k-heart44-2.jpg"
       ],
-      "tone": "silver-lift",
-      "size": "4×4 см",
-      "cat": "heart",
       "shape": "heart",
-      "badge": "найбільше"
-    },
-    {
-      "type": "item",
-      "sku": "K-02",
-      "title": "Серце з віконцем",
+      "badge": "найбільше",
       "price": "від 600 грн",
-      "text": "Серце з ажурною рамкою та віконцем-сердечком.",
+      "text": "Найбільше серце в колекції — з ажурним візерунком і сердечком посередині.",
+      "tone": "silver-lift",
+      "cat": "heart",
+      "title": "Серце велике ажурне",
       "tags": [
         "1 фото — 600 грн",
         "2 фото — 650 грн",
         "срібне покриття"
       ],
+      "type": "item",
+      "sku": "K-01"
+    },
+    {
+      "size": "2,6×2,8 см",
       "photos": [
         "photos/tile/k-heartwin-1.jpg",
         "photos/tile/k-heartwin-2.jpg"
       ],
-      "tone": "silver-lift",
-      "size": "2,6×2,8 см",
-      "cat": "heart",
-      "shape": "heart"
-    },
-    {
-      "type": "item",
-      "sku": "K-03",
-      "title": "Серце-плетінка",
+      "shape": "heart",
       "price": "від 600 грн",
-      "text": "Серце з рельєфною плетінкою.",
+      "text": "Серце з ажурною рамкою та віконцем-сердечком.",
+      "tone": "silver-lift",
+      "cat": "heart",
+      "title": "Серце з віконцем",
       "tags": [
         "1 фото — 600 грн",
         "2 фото — 650 грн",
         "срібне покриття"
       ],
+      "type": "item",
+      "sku": "K-02"
+    },
+    {
+      "size": "2,6×2,8 см",
       "photos": [
         "photos/tile/k-heartmesh-1.jpg",
         "photos/tile/k-heartmesh-2.jpg"
       ],
+      "shape": "heart",
+      "price": "від 600 грн",
+      "text": "Серце з рельєфною плетінкою.",
       "tone": "silver-lift",
-      "size": "2,6×2,8 см",
       "cat": "heart",
-      "shape": "heart"
-    },
-    {
-      "type": "item",
-      "sku": "K-06",
-      "title": "Серце-філігрань",
-      "price": "600 грн",
-      "text": "Маленьке серце з ажурною філігранню. У цю модель вміщується лише одне фото.",
+      "title": "Серце-плетінка",
       "tags": [
-        "лише 1 фото",
+        "1 фото — 600 грн",
+        "2 фото — 650 грн",
         "срібне покриття"
       ],
+      "type": "item",
+      "sku": "K-03"
+    },
+    {
+      "size": "2,4×2,5 см",
       "photos": [
         "photos/ai/k-heartfil-1.jpg",
         "photos/ai/k-heartfil-2.jpg"
       ],
-      "tone": "silver",
-      "size": "2,4×2,5 см",
-      "cat": "heart",
       "shape": "heart",
-      "badge": "лише 1 фото"
-    },
-    {
-      "type": "item",
-      "sku": "K-09",
-      "title": "Круг ажурний",
+      "badge": "лише 1 фото",
       "price": "600 грн",
-      "text": "Ажурний круглий кулон. У цю модель вміщується лише одне фото.",
+      "text": "Маленьке серце з ажурною філігранню. У цю модель вміщується лише одне фото.",
+      "tone": "silver",
+      "cat": "heart",
+      "title": "Серце-філігрань",
       "tags": [
         "лише 1 фото",
         "срібне покриття"
       ],
+      "type": "item",
+      "sku": "K-06"
+    },
+    {
+      "size": "2,6×2,5 см",
       "photos": [
         "photos/tile/k-round1-1.jpg",
         "photos/tile/k-round1-2.jpg"
       ],
-      "tone": "silver-lift",
-      "size": "2,6×2,5 см",
-      "cat": "round",
       "shape": "circle",
-      "badge": "лише 1 фото"
+      "badge": "лише 1 фото",
+      "price": "600 грн",
+      "text": "Ажурний круглий кулон. У цю модель вміщується лише одне фото.",
+      "tone": "silver-lift",
+      "cat": "round",
+      "title": "Круг ажурний",
+      "tags": [
+        "лише 1 фото",
+        "срібне покриття"
+      ],
+      "type": "item",
+      "sku": "K-09"
     },
     {
-      "type": "locket",
-      "sku": "K-11",
-      "title": "Кулон квадрат",
       "size": "",
-      "cat": "book",
+      "photos": [],
       "shape": "square",
       "badge": "скоро",
       "price": "",
       "text": "Квадратний кулон — новинка, яка скоро зʼявиться в колекції. Напишіть нам, і ми повідомимо, щойно він буде в наявності.",
+      "cat": "book",
+      "title": "Кулон квадрат",
       "tags": [
         "новинка",
         "срібне покриття"
       ],
-      "photos": []
+      "type": "locket",
+      "sku": "K-11"
     },
     {
-      "type": "item",
-      "sku": "A-01",
-      "title": "Міні-альбом прозорий",
-      "price": "",
-      "text": "Прозорий міні-альбом на 20 ваших фото.",
-      "tags": [
-        "20 фото"
-      ],
+      "size": "6,6×5 см",
       "photos": [
         "photos/ai/a-clear-o1.jpg",
         "photos/ai/a-clear-o2.jpg",
         "photos/ai/a-clear-open.jpg"
       ],
+      "price": "",
+      "text": "Прозорий міні-альбом на 20 ваших фото.",
       "auto": true,
-      "size": "6,6×5 см",
-      "cat": "album"
+      "cat": "album",
+      "title": "Міні-альбом прозорий",
+      "tags": [
+        "20 фото"
+      ],
+      "type": "item",
+      "sku": "A-01"
     },
     {
-      "type": "item",
-      "sku": "A-03",
-      "title": "Міні-альбом з екошкіри",
-      "price": "",
-      "text": "Міні-альбом в обкладинці з екошкіри. Кольори: чорний, сірий, рожевий, червоний.",
-      "tags": [
-        "4 кольори",
-        "екошкіра"
-      ],
+      "size": "4,5×3,7 см",
       "photos": [
         "photos/ai/a-eco-b.jpg",
         "photos/ai/a-eco-w.jpg",
@@ -265,10 +261,10 @@
         "photos/tile/a-eco-7.jpg",
         "photos/tile/a-eco-8.jpg"
       ],
-      "auto": true,
-      "size": "4,5×3,7 см",
-      "cat": "album",
       "badge": "4 кольори",
+      "price": "",
+      "text": "Міні-альбом в обкладинці з екошкіри. Кольори: чорний, сірий, рожевий, червоний.",
+      "auto": true,
       "colors": [
         {
           "name": "Чорний",
@@ -290,22 +286,30 @@
           "hex": "#c8102e",
           "i": 3
         }
-      ]
+      ],
+      "cat": "album",
+      "title": "Міні-альбом з екошкіри",
+      "tags": [
+        "4 кольори",
+        "екошкіра"
+      ],
+      "type": "item",
+      "sku": "A-03"
     },
     {
-      "type": "item",
-      "sku": "A-02",
-      "title": "Міні-альбом з блискітками",
-      "price": "",
-      "text": "Той самий міні-альбом, але в обкладинці з блискітками.",
-      "tags": [
-        "20 фото"
-      ],
+      "size": "6,4×5 см",
       "photos": [
         "photos/tile/a-glitter-up.jpg"
       ],
-      "size": "6,4×5 см",
-      "cat": "album"
+      "price": "",
+      "text": "Той самий міні-альбом, але в обкладинці з блискітками.",
+      "cat": "album",
+      "title": "Міні-альбом з блискітками",
+      "tags": [
+        "20 фото"
+      ],
+      "type": "item",
+      "sku": "A-02"
     },
     {
       "type": "item",
@@ -505,9 +509,5 @@
       "title": "Протирайте мʼякою серветкою",
       "text": "Суха мʼяка тканина повертає блиск. Без абразивів і хімії."
     }
-  ],
-  "hero": {
-    "photo1": "photos/hero-1.jpg",
-    "photo2": "photos/hero-2.jpg"
-  }
+  ]
 }
